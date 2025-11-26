@@ -1,0 +1,28 @@
+#LoginTable{
+    float: left;
+}
+.box{
+    margin-left: 10px;
+    margin-right: 30px;
+    margin-bottom: 30px;
+    padding: 5px;
+    border: 1px,solid,black;
+}
+table th{
+    background-color: green;
+    color: white;
+    text-align: center;
+}
+
+.admin-btn{
+    position: fixed;
+    bottom:20px;
+    right:20px;
+    background-color: #444;
+    color:white;
+    padding: 10px 25px;
+    border-radius: 5px;
+    box-shadow: 0px 2px 4px rgba((0,0,0,0.2));
+    text-decoration: none;
+
+}

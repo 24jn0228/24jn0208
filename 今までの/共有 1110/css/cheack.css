@@ -1,0 +1,50 @@
+#myDialog {
+  width: 26em;
+  max-height: 50%;
+  border: none;
+  padding: 0;
+  border-radius:10px;
+}
+dialog::backdrop {
+  background-color: rgba(0, 0, 0,0.6);
+}
+#myDialog .header {
+  background-color: #fff;
+  color: #3498db;
+  font-weight: bold;
+  padding: 2em 2em 1em;
+  position: sticky;
+  top: 0;
+}
+#myDialog .body {
+  background-color: #fff;
+  padding: 0 2em 1em;
+}
+#myDaialog .inner{
+  padding: 1em;
+}
+#myDialog .footer {
+  background-color: #fff;
+  padding: 0;
+  position: sticky;
+  bottom: 0;
+  display: flex; 
+}
+#myDialog .button {
+  width: 50%;
+  height: 55px;
+  border: none;
+  cursor: pointer;
+  font-size: 200%;
+}
+#myDialog .button:hover {
+  opacity: 0.8;
+}
+#myDialog .button.no {
+  background-color: #abb1ad;
+  color: #fff;
+}
+#myDialog .button.ok {
+  background-color: #3498db;
+  color: #fff;
+}
